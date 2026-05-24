@@ -1,0 +1,5 @@
+{
+  "name": "OmniForge Operations",
+  "query": "TABLE file.name, created, type FROM \"wiki\" SORT created DESC",
+  "id": "omniforge-ops-base"
+}

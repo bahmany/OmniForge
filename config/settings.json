@@ -1,0 +1,22 @@
+{
+  "ollamaUrl": "http://192.168.1.10:11434",
+  "ollamaChatPath": "/api/chat",
+  "model": "qwen2.5-coder:7b",
+  "seleniumUrl": "http://192.168.1.89:4444",
+  "gitServer": "http://192.168.1.20",
+  "defaultWorkspace": "D:/workspaces/omniforge",
+  "bridgePort": 8787,
+  "rolesFile": "config/roles.json",
+  "maxIterations": 40,
+  "temperature": 0.2,
+  "coordinatorModel": "qwen2.5-coder:14b",
+  "codingModel": "qwen2.5-coder:7b",
+  "analysisModel": "deepseek-r1:7b",
+  "researchModel": "llama3.2:3b",
+  "reverseEngModel": "qwen2.5-coder:7b",
+  "coordinatorUrl": "",
+  "codingUrl": "",
+  "analysisUrl": "",
+  "researchUrl": "",
+  "reverseEngUrl": ""
+}

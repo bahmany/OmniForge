@@ -1,0 +1,8 @@
+/build/
+/build*/
+/out/
+/.vs/
+*.user
+_deps/
+CMakeCache.txt
+CMakeFiles/
