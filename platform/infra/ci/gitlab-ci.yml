@@ -1,0 +1,8 @@
+stages: [lint, test]
+
+backend_test:
+  stage: test
+  image: python:3.11
+  script:
+    - pip install fastapi pydantic pytest
+    - PYTHONPATH=platform/backend pytest -q platform/backend/app/tests
